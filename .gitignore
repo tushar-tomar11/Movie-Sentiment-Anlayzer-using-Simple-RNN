@@ -56,6 +56,7 @@ Thumbs.db
 
 # Streamlit
 .streamlit/
+.streamlit/secrets.toml
 
 # Logs
 *.log
@@ -66,3 +67,7 @@ Thumbs.db
 .env.development.local
 .env.test.local
 .env.production.local
+
+# Temporary files
+*.tmp
+*.temp
